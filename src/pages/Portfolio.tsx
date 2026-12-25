@@ -182,7 +182,7 @@ const Portfolio = () => {
               variants={containerVariants}
               initial="hidden"
               whileInView="visible"
-              viewport={{ once: true, amount: 0.1 }}
+              viewport={{ once: true, amount: 0.01 }}
               className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
             >
               {section.items.map((item) => section.render(item as never))}

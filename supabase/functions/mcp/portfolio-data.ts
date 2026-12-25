@@ -12,12 +12,12 @@ export const profile = {
   headline: "A Data Analyst who transforms numbers into narratives.",
   location: "Leeds, England",
   currentRoles: [
-    "AI Automation Engineer at INOOKEY (Birmingham, UK)",
-    "PGT Faculty Officer at The University of Leeds",
-    "MSc Data Science and Analytics student, University of Leeds",
+    "Market Research Analyst at INOOKEY (Birmingham, UK)",
+    "Shift Manager at I am Doner (Leeds, UK)",
+    "MSc Data Science and Analytics graduate (Distinction), University of Leeds",
   ],
   links: {
-    website: "https://krithik-sharan.vercel.app",
+    website: "https://krithiksharan.vercel.app",
     email: "krithiksharan13@gmail.com",
     linkedin: "https://www.linkedin.com/in/krithiksharan",
     github: "https://github.com/krithiksharan13",
@@ -25,13 +25,40 @@ export const profile = {
 };
 
 export const about =
-  "Krithik Sharan is a data analyst drawn to structure and clarity - where others see chaos, he sees patterns. His path into data science started with a love of probability and a desire to solve real-world problems, and has taken him through fintech, business intelligence, and risk analytics. A project he is proud of: digitising decades of investment data at Radiant Ventures, blending data migration, change management, and human connection - building master tables from scratch and helping financial veterans adopt new workflows. He has hands-on experience with SQL, Python, Power BI, R, and a background in risk assessment, A/B testing, and UI design, delivering insights that reduced losses, accelerated decisions, and improved retention. He is now pursuing an MSc in Data Science and Analytics at the University of Leeds, going deeper into research and machine learning. Outside work he is a completionist gamer (RPGs, FPS, puzzles) and a keen sportsman - he captained his school's first football, volleyball, and basketball teams in South Tamil Nadu and later played university-level volleyball. He is based in Leeds, England and is happy to talk over coffee or a plate of biryani.";
+  "Krithik Sharan is a data analyst drawn to structure and clarity - where others see chaos, he sees patterns. His path into data science started with a love of probability and a desire to solve real-world problems, and has taken him through fintech, business intelligence, and risk analytics. A project he is proud of: digitising decades of investment data at Radiant Ventures, blending data migration, change management, and human connection - building master tables from scratch and helping financial veterans adopt new workflows. He has hands-on experience with SQL, Python, Power BI, R, and a background in risk assessment, A/B testing, and UI design, delivering insights that reduced losses, accelerated decisions, and improved retention. He completed an MSc in Data Science and Analytics at the University of Leeds with Distinction in November 2026, going deeper into research and machine learning. Outside work he is a completionist gamer (RPGs, FPS, puzzles) and a keen sportsman - he captained his school's first football, volleyball, and basketball teams in South Tamil Nadu and later played university-level volleyball. He is based in Leeds, England and is happy to talk over coffee or a plate of biryani.";
 
 export const professionalExperiences = [
   {
+    role: "Market Research Analyst",
+    company: "INOOKEY - Birmingham, United Kingdom",
+    duration: "January 2026 - Present",
+    description: "Remote internship turning market data into insight for sales, marketing and leadership teams.",
+    achievements: [
+      "Automated 3+ web scraping and ETL pipelines using Python and n8n, eliminating repetitive manual data collection.",
+      "Built 30+ interactive Power BI and Tableau dashboards for sales, marketing, and leadership teams.",
+      "Reduced reporting turnaround time by 60% through automated data ingestion and dashboard refresh pipelines.",
+      "Increased customer acquisition by 25% by delivering data-driven market insights and opportunity analysis.",
+    ],
+  },
+  {
+    role: "Student Consultant",
+    company: "Aevum Foundry AI - London, United Kingdom",
+    duration: "August 2026 - September 2026",
+    description: "Remote consultancy placement with a UK start-up building private, on-device AI for education, completed in a team of five as the work experience part of my MSc.",
+    achievements: [
+      "Led product development on a feasibility study into affordable, privacy-first assistive communication (AAC) for people who can't reliably speak or type.",
+      "Assessed symbol-based, eye-gaze, gesture, silent-speech and muscle-based inputs, and benchmarked established providers such as Tobii Dynavox, Smartbox and PRC-Saltillo.",
+      "Identified affordability and portability as the market gap, with UK eye-gaze devices costing from about £4,700 to over £8,000.",
+      "Turned an open brief into a clear direction, steering the concept from a physical device to a software-only platform that runs on tablets schools already own.",
+      "Designed the architecture for the Aevum Passport & Dynamic AAC Keyboard: an offline-first, traceable rule-based engine with encrypted on-device profiles, portable through the Open Board Format.",
+      "Built UK GDPR, the ICO Children's Code, and symbol and voice licensing into the concept from the start.",
+      "Sized the need in England at 538,547 pupils with EHC plans and 24,499 schools, and presented the final pitch to the client on 24 September 2026.",
+    ],
+  },
+  {
     role: "AI Automation Engineer",
     company: "INOOKEY - Birmingham, United Kingdom",
-    duration: "November 2025 - Present",
+    duration: "November 2025 - January 2026",
     description:
       "Working with N8N automations and workflows based on client requirements.",
     achievements: [
@@ -87,15 +114,49 @@ export const professionalExperiences = [
 
 export const otherExperiences = [
   {
-    role: "Post Graduate (Taught) Faculty Officer",
-    company: "The University of Leeds - Leeds University Union",
-    duration: "November 2025 - present",
-    description:
-      "Selected as the Faculty Officer representing all Engineering and Physical Sciences departments.",
+    role: "Shift Manager",
+    company: "I am Doner - Leeds, United Kingdom",
+    duration: "April 2026 - Present",
+    description: "Part-time role running shifts, staffing and daily operations.",
     achievements: [
-      "Created and launched the official EPS Student Community Instagram, a faculty-wide communication channel supporting 100+ EPS students.",
-      "Represented EPS PGT students in quality assurance, international student life, and inter-school communication, escalating student feedback to faculty-level discussions.",
-      "Participated in FTSEC meetings, formally presenting student concerns and ensuring PGT perspectives were reflected in faculty decisions.",
+      "Manage a team of 6, building the weekly rota in Deputy and Excel around individual limits of 20 hours for students and 30 hours for other staff.",
+      "Run 4 shifts (29 hours) per week, with full responsibility for opening and closing the store.",
+      "Track sales through the Flipdish kiosk system, with takings of up to £2,400 per shift.",
+      "Coordinate up to 300 orders per shift and 30-40 per hour at peak, across in-store, Uber Eats, Just Eat, Deliveroo and Flipdish.",
+      "Monitor stock levels daily and report shortages to the owners to inform purchasing.",
+      "Trained 2 new employees to work independently within a month.",
+      "Reduced customer wait times and brought staff no-shows to near zero.",
+    ],
+  },
+  {
+    role: "PGT Faculty Officer - Engineering and Physical Sciences",
+    company: "Leeds University Union - University of Leeds",
+    duration: "November 2025 - June 2026",
+    description: "Represented postgraduate taught students across all Engineering and Physical Sciences (EPS) departments.",
+    achievements: [
+      "Independently established the EPS Social Media Team Pilot Programme and launched the official EPS Student Community Instagram, a faculty-wide channel supporting 100+ students.",
+      "Represented students in Office for Students (OfS) meetings, Education Summit 2026, LUU Strategy Meetings, Faculty Officer Senate, and academic alignment and timetabling discussions.",
+      "Presented student feedback in FTSEC, ISAB, focus groups and engagement consultations, informing faculty and university decision-making.",
+      "Served as a nominee, scoring panel member and judge for the EPS Partnership Awards across multiple categories.",
+      "Contributed student perspectives to the National Student Survey (NSS), and feedback and testing to the Student App and UniLeeds App.",
+      "Led promotion of the Leeds University Union elections and contributed to LeadLUU campaign content to increase student participation.",
+      "Volunteered with The Diversity Blog at LUU's World Unite Festival 2026, promoting inclusivity and student engagement.",
+      "Received the Academic Rep of the Year award (EPS Partnership Awards) and a Special Recognition Award (LUU School Rep Celebration).",
+    ],
+  },
+  {
+    role: "Event Head - EGN Build-a-thon 2026",
+    company: "EGN Ministries - Leeds, United Kingdom",
+    duration: "March 2026 - April 2026",
+    description: "Led a 2-track Build-a-thon (Hackathon + Pitchathon) end to end, from planning to final presentations.",
+    achievements: [
+      "Managed 30+ registered teams and around 44 participants, with 12 finalist teams presenting on event day.",
+      "Designed the full event flow, including the agenda, judging framework and evaluation criteria.",
+      "Secured and coordinated 2 sponsors (EGN Ministries and Featherless AI), managing partnerships, prizes and participant credits.",
+      "Onboarded and coordinated 4 industry judges, streamlining evaluation with structured rubrics and scoring sheets.",
+      "Built submission workflows that handled entries from 18+ teams across both tracks.",
+      "Led participant communication across email and Discord, and hosted and moderated the live event for 3+ hours.",
+      "Coordinated venue setup and a 4-person organising team, then ran post-event feedback, 300+ media files and certificates for 30+ recipients.",
     ],
   },
   {
@@ -301,9 +362,24 @@ export const portfolioProjects = [
 
 export const hackathonProjects = [
   {
+    title: "Moneyball Scout - AQX Sports Analytics Data Bowl 4.0",
+    description: "A scouting tool that prices every regular player in Europe's Big 5 football leagues (19,400 player-seasons, 2019/20 to 2025/26) and flags the ones the transfer market undervalues. In a walk-forward backtest, its picks grew in value 38% more than comparable players over two years. Took 3rd place in a data bowl with 208 participants.",
+    githubUrl: "https://github.com/krithiksharan13/moneyball-scout",
+    liveUrl: "https://moneyball-scout-i4jmrkyytwz3guryvenkpg.streamlit.app/",
+    tools: [
+      "Python",
+      "LightGBM",
+      "Machine Learning",
+      "Streamlit",
+      "Plotly",
+      "Google Gemini",
+    ],
+    result: "3rd Place",
+  },
+  {
     title: "SharkNinja JailbreakEDU AI Hackathon",
     description:
-      "Collaborated with a multidisciplinary team to develop an AI-driven solution for a real-world business challenge set by SharkNinja. Recognised among the top-performing teams. Associated with the University of Leeds.",
+      "Collaborated with a multidisciplinary team to develop an AI-driven solution for a real-world business challenge set by SharkNinja. Recognised among the top-performing teams. Selected as one of 28 students from across EMEA for the event at the company's Battersea office in London, 27-28 July 2026. Associated with the University of Leeds.",
     result: "Top 5",
   },
   {
@@ -316,6 +392,14 @@ export const hackathonProjects = [
     result: "Top 10 Finalist",
   },
   {
+    title: "LeedsHack 2026: Athena",
+    description: "A student-led reimagining of Minerva, the University of Leeds' learning platform, paired with a refreshed mobile app. Athena brings timetables, learning, attendance and community into one dashboard, with gamified progress and early alerts for students at risk of disengaging. An academic prototype, not affiliated with the University.",
+    githubUrl: "https://github.com/krithiksharan13/The-Aegis",
+    liveUrl: "https://6988763ced27c437aed64f48--cute-kringle-0d5701.netlify.app",
+    tools: ["Python", "FastAPI", "SQLAlchemy", "SQLite", "Tailwind CSS"],
+    result: "Submission",
+  },
+  {
     title: "CheerpJ 2025",
     description:
       "A fully interactive GameBoy-style web console built with only HTML, CSS, and vanilla JavaScript, capable of running Java .jar games in the browser via CheerpJ 3.0. CheerpJ Hackathon 2025 winner.",
@@ -326,10 +410,10 @@ export const hackathonProjects = [
   {
     title: "AETHRA GLOBAL IDEATHON 2025: VoiceCity",
     description:
-      "Reimagining urban accessibility through community-driven data and AI-powered technology. Finalist among 250+ submissions.",
+      "Reimagining urban accessibility through community-driven data and AI-powered technology. Finalist among 250+ submissions, with an honorable mention.",
     githubUrl: "https://github.com/krithiksharan13/AETHRA-GLOBAL-IDEATHON-2025",
     liveUrl: "https://aethra-global-ideathon-2025.onrender.com/",
-    result: "Finalist",
+    result: "Finalist - Honorable Mention",
   },
   {
     title: "Spooky Maze - Escape the Alchemist's Study",
@@ -354,7 +438,7 @@ export const hackathonProjects = [
       "The portfolio website itself, built and submitted for the DevOne Hack hackathon.",
     githubUrl:
       "https://github.com/krithiksharan13/Portfolio",
-    liveUrl: "https://krithik-sharan.vercel.app/",
+    liveUrl: "https://krithiksharan.vercel.app/",
     result: "Submission",
   },
 ];
@@ -378,7 +462,49 @@ export const honours = [
   },
 ];
 
+export const talks = [
+  {
+    title: "Panel Talk: The Learner Experience",
+    type: "Panel",
+    event: "Genio Town Hall",
+    date: "2026",
+    description: "Joined a panel of students from different universities in front of 100+ Genio employees, discussing higher education, student life, balancing studies and how AI is shaping the way we learn. My first panel discussion, invited by one of the judges I met at LeedsHack 2026.",
+  },
+  {
+    title: "Forecasting the Beautiful Game",
+    type: "Research Poster",
+    event: "Leeds Annual Statistical Research Workshop (LASR), University of Leeds",
+    date: "29-30 June 2026",
+    description: "Presented a research poster on Bayesian inference and graphical models for World Cup 2026 prediction, covering the methodology, the 50,000-run tournament simulation and forecast calibration.",
+  },
+];
+
 export const academicProjects = [
+  {
+    title: "Forecasting the Beautiful Game: World Cup 2026 Prediction",
+    tag: "Postgraduate",
+    subtitle: "Research Poster | Leeds Annual Statistical Research Workshop (LASR) 2026",
+    overview: "A research poster on forecasting international football tournaments with Bayesian inference and probabilistic graphical models. It moves beyond single predictions to calibrated probabilities that explicitly quantify uncertainty.",
+    methods: [
+      "Extended Dixon-Coles goal model, fitted to over a decade of international match data",
+      "Bayesian updating of team strength, expressed as a probabilistic graphical model",
+      "50,000 simulations of the FIFA World Cup 2026",
+      "Calibration check on held-out matches",
+    ],
+    tools: [
+      "Python",
+      "SciPy",
+      "PyMC",
+      "Pandas",
+      "Matplotlib",
+    ],
+    results: [
+      "Estimated tournament-winning probabilities for the leading contenders, including a pre-tournament 12.32% for Argentina",
+      "Produced a transparent, interpretable framework that extends to other decisions under uncertainty",
+      "Presented at LASR 2026, University of Leeds, on 29-30 June 2026",
+    ],
+    githubUrl: "https://github.com/krithiksharan13/LASR-Academic-Poster",
+  },
   {
     title: "Leeds Crime Patterns: A Comparative Analysis of Student Areas",
     tag: "Postgraduate",
@@ -459,6 +585,49 @@ export const academicProjects = [
 
 export const competitions = [
   {
+    title: "International Quant Championship 2026",
+    position: "32nd in the UK",
+    issuer: "WorldQuant BRAIN",
+    date: "May - Jun 2026",
+    summary: "Qualified for Stage 2 of WorldQuant BRAIN's global quantitative finance competition, finishing 32nd among UK teams and 4,382nd worldwide.",
+    highlights: [
+      "Placed in the top 20% of teams globally in Stage 1.",
+      "Developed and submitted 19 high-scoring alphas as a team over three weeks.",
+      "Climbed from 82nd to 32nd in the UK and from 14,355th to 4,382nd globally.",
+      "Ranked 22nd in the UK and around 1,050th globally before the final evaluation on WorldQuant's hidden dataset.",
+      "Alpha research, signal design and rapid iteration",
+      "Hands-on lesson in overfitting, robustness and out-of-sample validation",
+    ],
+  },
+  {
+    title: "WorldQuant Challenge",
+    position: "Gold Level",
+    issuer: "WorldQuant BRAIN",
+    date: "2026",
+    summary: "Reached Gold level in the individual challenge, earning the opportunity to join the WorldQuant BRAIN program as a consultant and to compete in the International Quant Championship.",
+    highlights: [
+      "Started with almost no background in quantitative finance, learning through workshops, online lectures and tutorials.",
+      "Built, tested and submitted trading signals (alphas) across many iterations to progress from Level 1 to Gold.",
+      "Quantitative research and data-driven thinking",
+      "Persistence through repeated testing and refinement",
+    ],
+  },
+  {
+    title: "SimVenture Evolve! 26",
+    position: "£1M+ Valuation",
+    issuer: "SimVenture",
+    date: "2026",
+    summary: "Competed with team Shift Happens against more than 150 teams worldwide in a business simulation, building a bicycle company valued at over £1 million.",
+    highlights: [
+      "Ran the company quarter by quarter over five simulated years, across R&D, product design, pricing, production, staffing, marketing, sales, finance and sustainability.",
+      "Recovered from a first bike that launched at £899 to zero orders by using customer research to move into the Leisure segment and reprice.",
+      "Invested in R&D and automation, scaling to roughly 800 bikes a quarter.",
+      "Nearly £100K profit a quarter by the final year",
+      "Finished debt-free",
+      "Kept sustainability above the 75% minimum throughout",
+    ],
+  },
+  {
     title:
       "Innovate, Validate, Pitch! Mini Business Bootcamp (Tech & Innovation)",
     position: "1st Place",
@@ -526,12 +695,14 @@ export const certificateCategories = [
 
 export const volunteering = [
   {
-    role: "Academic Support Volunteer",
-    company: "IntoUniversity",
+    role: "Academic Mentor",
+    company: "IntoUniversity - East Centre, Leeds",
     duration: "December 2025 - Present",
-    description:
-      "Tutoring secondary school children in science and maths, and providing guidance on university selection.",
-    achievements: [],
+    description: "Mentoring and tutoring secondary school students in science and maths, and guiding them on university choices.",
+    achievements: [
+      "Share advice and experience that helps young people think about their future aspirations.",
+      "Recognised at the University of Leeds Volunteering Celebration 2025/26 for this work.",
+    ],
   },
   {
     role: "Self-Organized Volunteer Educator for Government School Rural Children",
@@ -587,9 +758,9 @@ export const education = [
   {
     institution: "The University of Leeds",
     location: "Leeds, England",
-    degree: "Master of Science in Data Science and Analytics",
-    duration: "September 2025 - Present",
-    grade: "In Progress",
+    degree: "Master of Science in Data Science and Analytics with Work Experience",
+    duration: "September 2025 - November 2026",
+    grade: "Distinction",
     coreModules: [
       "Data Science",
       "Learning Skills through Case Studies",

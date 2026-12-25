@@ -17,6 +17,7 @@ import {
   portfolioProjects,
   profile,
   professionalExperiences,
+  talks,
   volunteering,
 } from "../supabase/functions/mcp/portfolio-data.ts";
 import { testimonials } from "../src/data/testimonialsData.ts";
@@ -101,6 +102,13 @@ h("Honours & awards");
 for (const a of honours) {
   lines.push(`### ${a.title} - ${a.issuer}, ${a.date}`);
   if (a.description) lines.push(a.description);
+  lines.push("");
+}
+
+h("Talks and presentations");
+for (const t of talks) {
+  lines.push(`### ${t.title} - ${t.type} (${t.event}, ${t.date})`);
+  lines.push(t.description);
   lines.push("");
 }
 

@@ -1,16 +1,59 @@
+import egnHosting from '@/assets/experience/egn-hosting.webp';
+import egnGroup from '@/assets/experience/egn-group.webp';
+import egnCertificate from '@/assets/experience/egn-certificate.webp';
 
 import { ExperienceItem } from './professionalExperience';
 
 export const otherExperiences: ExperienceItem[] = [
   {
-    role: 'Post Graduate(Taught) Faculty Officer',
-    company: 'The University of Leeds - Leeds University Union',
-    duration: 'November 2025 - present',
-    description: 'Selected as the Faculty Officer Representing all the Engineering and Physical Sciences Departments.',
+    role: "Shift Manager",
+    company: "I am Doner - Leeds, United Kingdom",
+    duration: "April 2026 - Present",
+    description: "Part-time role running shifts, staffing and daily operations.",
     achievements: [
-      'Created and launched the official EPS Student Community Instagram, establishing a single faculty-wide communication channel that supports 100+ EPS students and improves reach, awareness, and engagement across all schools.',
-      'Represented EPS PGT students in quality assurance, international student life, and inter-school communication initiatives, collecting, synthesising, and escalating student feedback to influence faculty-level discussions and student experience improvements.',
-      'Actively participated in FTSEC meetings, formally presenting student concerns and insights, and ensuring PGT perspectives were reflected in faculty decisions, policy discussions, and cross-school coordination.',
+      "Manage a team of 6, building the weekly rota in Deputy and Excel around individual limits of 20 hours for students and 30 hours for other staff.",
+      "Run 4 shifts (29 hours) per week, with full responsibility for opening and closing the store.",
+      "Track sales through the Flipdish kiosk system, with takings of up to £2,400 per shift.",
+      "Coordinate up to 300 orders per shift and 30-40 per hour at peak, across in-store, Uber Eats, Just Eat, Deliveroo and Flipdish.",
+      "Monitor stock levels daily and report shortages to the owners to inform purchasing.",
+      "Trained 2 new employees to work independently within a month.",
+      "Reduced customer wait times and brought staff no-shows to near zero.",
+    ],
+  },
+  {
+    role: "PGT Faculty Officer - Engineering and Physical Sciences",
+    company: "Leeds University Union - University of Leeds",
+    duration: "November 2025 - June 2026",
+    description: "Represented postgraduate taught students across all Engineering and Physical Sciences (EPS) departments.",
+    achievements: [
+      "Independently established the EPS Social Media Team Pilot Programme and launched the official EPS Student Community Instagram, a faculty-wide channel supporting 100+ students.",
+      "Represented students in Office for Students (OfS) meetings, Education Summit 2026, LUU Strategy Meetings, Faculty Officer Senate, and academic alignment and timetabling discussions.",
+      "Presented student feedback in FTSEC, ISAB, focus groups and engagement consultations, informing faculty and university decision-making.",
+      "Served as a nominee, scoring panel member and judge for the EPS Partnership Awards across multiple categories.",
+      "Contributed student perspectives to the National Student Survey (NSS), and feedback and testing to the Student App and UniLeeds App.",
+      "Led promotion of the Leeds University Union elections and contributed to LeadLUU campaign content to increase student participation.",
+      "Volunteered with The Diversity Blog at LUU's World Unite Festival 2026, promoting inclusivity and student engagement.",
+      "Received the Academic Rep of the Year award (EPS Partnership Awards) and a Special Recognition Award (LUU School Rep Celebration).",
+    ],
+  },
+  {
+    role: "Event Head - EGN Build-a-thon 2026",
+    company: "EGN Ministries - Leeds, United Kingdom",
+    duration: "March 2026 - April 2026",
+    description: "Led a 2-track Build-a-thon (Hackathon + Pitchathon) end to end, from planning to final presentations.",
+    achievements: [
+      "Managed 30+ registered teams and around 44 participants, with 12 finalist teams presenting on event day.",
+      "Designed the full event flow, including the agenda, judging framework and evaluation criteria.",
+      "Secured and coordinated 2 sponsors (EGN Ministries and Featherless AI), managing partnerships, prizes and participant credits.",
+      "Onboarded and coordinated 4 industry judges, streamlining evaluation with structured rubrics and scoring sheets.",
+      "Built submission workflows that handled entries from 18+ teams across both tracks.",
+      "Led participant communication across email and Discord, and hosted and moderated the live event for 3+ hours.",
+      "Coordinated venue setup and a 4-person organising team, then ran post-event feedback, 300+ media files and certificates for 30+ recipients.",
+    ],
+    images: [
+      { src: egnHosting, alt: "Hosting the EGN Build-a-thon 2026" },
+      { src: egnGroup, alt: "On stage with participants and organisers at the EGN Build-a-thon" },
+      { src: egnCertificate, alt: "Event Head certificate, EGN Build-a-thon 2026" },
     ],
   },
   {

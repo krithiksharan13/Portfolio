@@ -1,3 +1,4 @@
+import aevumCertificate from '@/assets/experience/aevum-certificate.webp';
 
 export interface ExperienceItem {
   role: string;
@@ -6,13 +7,44 @@ export interface ExperienceItem {
   description: string;
   achievements: string[];
   companyLink?: string;
+  images?: { src: string; alt: string }[];
 }
 
 export const professionalExperiences: ExperienceItem[] = [
   {
+    role: "Market Research Analyst",
+    company: "INOOKEY - Birmingham, United Kingdom",
+    duration: "January 2026 - Present",
+    description: "Remote internship turning market data into insight for sales, marketing and leadership teams.",
+    achievements: [
+      "Automated 3+ web scraping and ETL pipelines using Python and n8n, eliminating repetitive manual data collection.",
+      "Built 30+ interactive Power BI and Tableau dashboards for sales, marketing, and leadership teams.",
+      "Reduced reporting turnaround time by 60% through automated data ingestion and dashboard refresh pipelines.",
+      "Increased customer acquisition by 25% by delivering data-driven market insights and opportunity analysis.",
+    ],
+  },
+  {
+    role: "Student Consultant",
+    company: "Aevum Foundry AI - London, United Kingdom",
+    duration: "August 2026 - September 2026",
+    description: "Remote consultancy placement with a UK start-up building private, on-device AI for education, completed in a team of five as the work experience part of my MSc.",
+    achievements: [
+      "Led product development on a feasibility study into affordable, privacy-first assistive communication (AAC) for people who can't reliably speak or type.",
+      "Assessed symbol-based, eye-gaze, gesture, silent-speech and muscle-based inputs, and benchmarked established providers such as Tobii Dynavox, Smartbox and PRC-Saltillo.",
+      "Identified affordability and portability as the market gap, with UK eye-gaze devices costing from about £4,700 to over £8,000.",
+      "Turned an open brief into a clear direction, steering the concept from a physical device to a software-only platform that runs on tablets schools already own.",
+      "Designed the architecture for the Aevum Passport & Dynamic AAC Keyboard: an offline-first, traceable rule-based engine with encrypted on-device profiles, portable through the Open Board Format.",
+      "Built UK GDPR, the ICO Children's Code, and symbol and voice licensing into the concept from the start.",
+      "Sized the need in England at 538,547 pupils with EHC plans and 24,499 schools, and presented the final pitch to the client on 24 September 2026.",
+    ],
+    images: [
+      { src: aevumCertificate, alt: "Certificate of Completion - Engineering and Physical Sciences MSc with Work Experience" },
+    ],
+  },
+  {
     role: 'AI Automation Engineer',
     company: 'INOOKEY - Birmingham, United Kingdom',
-    duration: 'November 2025 - Present',
+    duration: 'November 2025 - January 2026',
     description: 'Working with N8N automations and workflows based on client requirements.',
     achievements: [
       'Working with N8N automations and workflows based on client requirements',

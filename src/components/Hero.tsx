@@ -47,30 +47,18 @@ const Hero = () => {
 
       pdf.addImage(img, 'WEBP', x, y, pdfImageWidth, pdfImageHeight);
       
-      // Add clickable link overlays for contact info on the PDF.
-      // NOTE: The coordinates are estimated based on the visual layout of the resume image.
-      // If the resume image is updated, these coordinates may need to be adjusted.
-      const emailUrl = "mailto:krithiksharan13@gmail.com";
-      const linkedInUrl = "https://www.linkedin.com/in/krithiksharan";
-      const githubUrl = "https://github.com/krithiksharan13";
-
-      // Ratios for positioning and sizing the link areas relative to the image size
-      const linkXRatio = 0.55;
-      const linkWidthRatio = 0.4;
-      const linkHeightRatio = 0.0125;
-
-      const addLink = (yRatio: number, url: string) => {
-        const linkX = x + pdfImageWidth * linkXRatio;
-        const linkY = y + pdfImageHeight * yRatio;
-        const linkWidth = pdfImageWidth * linkWidthRatio;
-        const linkHeight = pdfImageHeight * linkHeightRatio;
-        pdf.link(linkX, linkY, linkWidth, linkHeight, { url });
-      };
-
-      // Add links for email, LinkedIn, and GitHub
-      addLink(0.08, emailUrl);
-      addLink(0.105, linkedInUrl);
-      addLink(0.1175, githubUrl);
+      // Clickable areas, measured in pixels on the resume image.
+      // If the resume image is replaced, update these coordinates.
+      const links = [
+        { left: 632, top: 152, width: 304, height: 30, url: "mailto:krithiksharan13@gmail.com" },
+        { left: 949, top: 152, width: 98, height: 30, url: "https://www.linkedin.com/in/krithiksharan" },
+        { left: 112, top: 1350, width: 344, height: 30, url: "https://github.com/krithiksharan13/BCG-GenAI-Job-Simulation-Forage" },
+        { left: 112, top: 1590, width: 390, height: 30, url: "https://github.com/krithiksharan13/Unified_Mentor_Heart_Rate_Analysis" },
+      ];
+      const scale = pdfImageWidth / imageWidth;
+      for (const { left, top, width, height, url } of links) {
+        pdf.link(x + left * scale, y + top * scale, width * scale, height * scale, { url });
+      }
 
           pdf.save('Krithik_Sharan_Resume.pdf');
           resolve();

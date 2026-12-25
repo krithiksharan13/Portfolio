@@ -7,7 +7,7 @@ const About = () => {
     <section id="about" className="py-20 md:py-32">
       <Seo
         title="About"
-        description="Krithik Sharan - data analyst with a background in fintech, business intelligence and risk analytics, now pursuing an MSc in Data Science at the University of Leeds."
+        description="Krithik Sharan - data analyst with a background in fintech, business intelligence and risk analytics, with an MSc in Data Science and Analytics (Distinction) from the University of Leeds."
       />
       <div className="container mx-auto px-4">
         <motion.div 
@@ -65,7 +65,7 @@ const About = () => {
           </div>
 
           <p>
-            🎓 Now, I'm pursuing my MSc in Data Science at the University of Leeds, diving deeper into research and machine learning - areas I've long admired (and finally decided to master).
+            🎓 I've completed my MSc in Data Science and Analytics at the University of Leeds with Distinction, diving deeper into research and machine learning - areas I've long admired (and finally decided to master).
           </p>
 
           <div className="bg-card/50 p-6 rounded-lg border border-border/50">

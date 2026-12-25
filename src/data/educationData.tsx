@@ -1,3 +1,6 @@
+import graduationStage from '@/assets/education/graduation-stage.webp';
+import graduationCelebration from '@/assets/education/graduation-celebration.webp';
+import graduationLeeds from '@/assets/education/graduation-leeds.webp';
 
 import { Badge } from '@/components/ui/badge';
 import React from 'react';
@@ -61,9 +64,14 @@ export const educationData = [
   {
     institution: 'The University of Leeds',
     location: 'Leeds, England',
-    degree: 'Master of Science in Data Science and Analytics',
-    duration: 'September 2025 - Present',
-    grade: 'In Progress',
+    degree: 'Master of Science in Data Science and Analytics with Work Experience',
+    duration: 'September 2025 - November 2026',
+    grade: 'Distinction',
+    images: [
+      { src: graduationStage, alt: "Crossing the stage at my University of Leeds graduation" },
+      { src: graduationCelebration, alt: "Graduation day at the University of Leeds" },
+      { src: graduationLeeds, alt: "In my graduation gown by the Leeds sign on campus" },
+    ],
     content: (
       <>
         <h4 className="font-semibold mb-2 text-foreground">Core Modules:</h4>

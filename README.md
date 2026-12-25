@@ -1,7 +1,7 @@
 # Krithik Sharan S A - Portfolio
 
 Personal portfolio site for Krithik Sharan S A, a data analyst and MSc Data
-Science student at the University of Leeds. Originally prototyped on Lovable,
+Science and Analytics graduate of the University of Leeds. Originally prototyped on Lovable,
 now a self-hosted single-page app on Vercel with a Supabase backend.
 
 <p align="center">

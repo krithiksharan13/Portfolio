@@ -82,17 +82,17 @@ const Index = () => {
             <SectionHeader title="Latest Experience" />
             <div className="max-w-3xl mx-auto text-center text-lg text-foreground/80 space-y-6 mb-8">
                 <div>
-                  <h3 className="text-2xl font-semibold text-primary">AI Automation Engineer</h3>
-                  <p className="font-medium text-xl">INOOKEY - Birmingham, United Kingdom | November 2025 - Present</p>
+                  <h3 className="text-2xl font-semibold text-primary">Market Research Analyst</h3>
+                  <p className="font-medium text-xl">INOOKEY - Birmingham, United Kingdom | January 2026 - Present</p>
                   <p>
-                    Working with N8N automations and workflows based on client requirements, automating client-facing workflows and conducting competitor market analysis.
+                    Automating data collection with Python and n8n, and building Power BI and Tableau dashboards for sales, marketing and leadership teams.
                   </p>
                 </div>
                 <div>
-                  <h3 className="text-2xl font-semibold text-primary">PGT Faculty Officer</h3>
-                  <p className="font-medium text-xl">The University of Leeds | November 2025 - Present</p>
+                  <h3 className="text-2xl font-semibold text-primary">Student Consultant</h3>
+                  <p className="font-medium text-xl">Aevum Foundry AI | August 2026 - September 2026</p>
                   <p>
-                    Supporting postgraduate taught students and faculty with academic and administrative matters.
+                    Led product development on a privacy-first assistive communication concept, from an open brief to the final client pitch.
                   </p>
                 </div>
             </div>

@@ -31,7 +31,7 @@ const CompetitionCard = ({ title, position, issuer, date, summary }: Competition
           </Badge>
         </div>
         <CardHeader>
-          <CardTitle className="pr-24 text-lg">
+          <CardTitle className="pr-36 text-lg">
             <Link to={to} className="hover:text-primary transition-colors">
               {title}
             </Link>

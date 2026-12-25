@@ -15,6 +15,7 @@ function - no external dependencies, no Lovable SDK.
 | `list_education` | Degrees, institutions, modules |
 | `list_volunteering` | Volunteering roles |
 | `list_honours` | Awards and recognition |
+| `list_talks` | Panels and research presentations |
 
 ## Files
 

@@ -1,6 +1,7 @@
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { motion } from 'framer-motion';
 import React from 'react';
+import ImageStrip, { type StripImage } from '@/components/ImageStrip';
 
 interface EducationCardProps {
   institution: string;
@@ -9,6 +10,7 @@ interface EducationCardProps {
   grade: string;
   location: string;
   content: React.ReactNode;
+  images?: StripImage[];
 }
 
 const itemVariants = {
@@ -16,7 +18,7 @@ const itemVariants = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.5 } }
 };
 
-const EducationCard = ({ institution, degree, duration, grade, location, content }: EducationCardProps) => {
+const EducationCard = ({ institution, degree, duration, grade, location, content, images }: EducationCardProps) => {
   return (
     <motion.div variants={itemVariants}>
       <Card className="bg-card/50 border-border/50 hover:border-primary/50 transition-colors duration-300 w-full mb-8">
@@ -35,6 +37,7 @@ const EducationCard = ({ institution, degree, duration, grade, location, content
         </CardHeader>
         <CardContent>
           {content}
+          <ImageStrip images={images} />
         </CardContent>
       </Card>
     </motion.div>

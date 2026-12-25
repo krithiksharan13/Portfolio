@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://krithik-sharan.vercel.app/sitemap.xml
+Sitemap: https://krithiksharan.vercel.app/sitemap.xml

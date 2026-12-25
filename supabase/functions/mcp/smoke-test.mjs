@@ -18,9 +18,10 @@ check("notifications/initialized -> null", handleRpc({ jsonrpc: "2.0", method: "
 // tools/list
 const list = handleRpc({ jsonrpc: "2.0", id: 2, method: "tools/list" });
 const names = (list?.result?.tools ?? []).map((t) => t.name);
-check("tools/list has 7 tools", names.length === 7);
+check("tools/list has 8 tools", names.length === 8);
 check("tools/list includes get_profile", names.includes("get_profile"));
 check("tools/list includes list_honours", names.includes("list_honours"));
+check("tools/list includes list_talks", names.includes("list_talks"));
 check("every tool has an object inputSchema", list.result.tools.every((t) => t.inputSchema?.type === "object"));
 
 // tools/call get_profile
@@ -37,7 +38,7 @@ check("list_projects search excludes non-matches", projData.academic.length === 
 // list_projects category filter
 const acad = handleRpc({ jsonrpc: "2.0", id: 5, method: "tools/call", params: { name: "list_projects", arguments: { category: "academic" } } });
 const acadData = acad.result.structuredContent.result;
-check("category=academic returns academic only", acadData.academic.length === 4 && acadData.portfolio.length === 0);
+check("category=academic returns academic only", acadData.academic.length === 5 && acadData.portfolio.length === 0);
 
 // list_experience filter
 const exp = handleRpc({ jsonrpc: "2.0", id: 6, method: "tools/call", params: { name: "list_experience", arguments: { category: "professional" } } });
@@ -68,7 +69,7 @@ const post = await handleRequest(
   }),
 );
 const postJson = await post.json();
-check("POST tools/list -> 7 tools", postJson.result.tools.length === 7);
+check("POST tools/list -> 8 tools", postJson.result.tools.length === 8);
 
 console.log(failures === 0 ? "\nALL PASS" : `\n${failures} FAILURE(S)`);
 process.exit(failures === 0 ? 0 : 1);

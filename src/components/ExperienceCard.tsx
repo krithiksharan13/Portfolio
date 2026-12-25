@@ -1,6 +1,7 @@
 
 import { Card, CardHeader, CardTitle, CardContent, CardDescription } from "@/components/ui/card";
 import { motion } from 'framer-motion';
+import ImageStrip, { type StripImage } from '@/components/ImageStrip';
 
 interface ExperienceCardProps {
   role: string;
@@ -9,6 +10,7 @@ interface ExperienceCardProps {
   achievements: string[];
   description?: string;
   companyLink?: string;
+  images?: StripImage[];
 }
 
 const itemVariants = {
@@ -16,7 +18,7 @@ const itemVariants = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.5 } }
 };
 
-const ExperienceCard = ({ role, company, duration, achievements, description, companyLink }: ExperienceCardProps) => {
+const ExperienceCard = ({ role, company, duration, achievements, description, companyLink, images }: ExperienceCardProps) => {
   return (
     <motion.div variants={itemVariants}>
       <Card className="bg-card/50 border-border/50 hover:border-primary/50 transition-colors duration-300 w-full">
@@ -48,6 +50,7 @@ const ExperienceCard = ({ role, company, duration, achievements, description, co
               <li key={index}>{item}</li>
             ))}
           </ul>
+          <ImageStrip images={images} />
         </CardContent>
       </Card>
     </motion.div>

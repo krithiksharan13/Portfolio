@@ -23,6 +23,7 @@ type AcademicProjectCardProps = AcademicProject;
 
 const AcademicProjectCard = ({
   title,
+  emoji,
   image,
   tag,
   subtitle,
@@ -37,12 +38,18 @@ const AcademicProjectCard = ({
     <motion.div variants={itemVariants} className="h-full">
       <Card className="h-full flex flex-col overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 hover:-translate-y-1 group">
         <Link to={to} className="block aspect-video overflow-hidden relative" aria-label={`${title} - details`}>
-          <img
-            src={image}
-            alt={title}
-            className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-            loading="lazy"
-          />
+          {image ? (
+            <img
+              src={image}
+              alt={title}
+              className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+              loading="lazy"
+            />
+          ) : (
+            <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-primary/20 to-secondary/20 text-7xl transition-transform duration-300 group-hover:scale-105" aria-hidden>
+              {emoji}
+            </div>
+          )}
           <Badge
             className={`absolute top-3 right-3 ${
               tag === 'Postgraduate'

@@ -123,6 +123,7 @@ function normalize(): NormalizedProject[] {
       meta: [p.issuer, p.date].filter(Boolean).join(" · "),
       sections: [...section("Details", p.details), ...section("Highlights", p.highlights)],
       closingNote: p.closingNote,
+      people: p.people,
     });
   }
 

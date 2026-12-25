@@ -22,6 +22,7 @@ import {
   portfolioProjects,
   profile,
   professionalExperiences,
+  talks,
   volunteering,
 } from "./portfolio-data.ts";
 
@@ -32,7 +33,8 @@ const INSTRUCTIONS =
   "summary and contact links, list_experience for work history, list_projects " +
   "for portfolio/hackathon/academic/competition projects, list_certificates " +
   "for certifications, list_education for degrees, list_volunteering for " +
-  "volunteering work, and list_honours for awards and recognition.";
+  "volunteering work, list_honours for awards and recognition, and list_talks " +
+  "for panels and presentations.";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -167,6 +169,13 @@ const tools: Tool[] = [
       "Krithik's honours and recognition (student representation awards), with issuer and date.",
     inputSchema: jsonSchema(),
     handler: () => honours,
+  },
+  {
+    name: "list_talks",
+    title: "List talks",
+    description: "Krithik's panels and research presentations, with event and date.",
+    inputSchema: jsonSchema(),
+    handler: () => talks,
   },
 ];
 

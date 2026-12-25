@@ -81,7 +81,7 @@ const Experience = () => {
             variants={containerVariants}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true, amount: 0.1 }}
+            viewport={{ once: true, amount: 0.01 }}
             className="space-y-8"
           >
             {professionalExperiences.map((exp, index) => (

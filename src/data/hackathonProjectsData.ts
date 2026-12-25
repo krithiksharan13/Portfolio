@@ -1,3 +1,7 @@
+import sharkninjaPresentation from '@/assets/hackathon/sharkninja-presentation.webp';
+import moneyballAward from '@/assets/hackathon/moneyball-award.webp';
+import leedshackTeam from '@/assets/hackathon/leedshack-team.webp';
+import leedshackAthena from '@/assets/hackathon/leedshack-athena.webp';
 import sharkninjaTeam from '@/assets/hackathon/sharkninja-team.webp';
 import sharkninjaCohort from '@/assets/hackathon/sharkninja-cohort.webp';
 import aiInTheBoxCertificate from '@/assets/hackathon/ai-in-the-box-certificate.webp';
@@ -28,11 +32,74 @@ export interface HackathonProject {
 
 export const hackathonProjects: HackathonProject[] = [
   {
+    title: "Moneyball Scout - AQX Sports Analytics Data Bowl 4.0",
+    description: "A scouting tool that prices every regular player in Europe's Big 5 football leagues (19,400 player-seasons, 2019/20 to 2025/26) and flags the ones the transfer market undervalues. In a walk-forward backtest, its picks grew in value 38% more than comparable players over two years. Took 3rd place in a data bowl with 208 participants.",
+    githubUrl: "https://github.com/krithiksharan13/moneyball-scout",
+    liveUrl: "https://moneyball-scout-i4jmrkyytwz3guryvenkpg.streamlit.app/",
+    tools: [
+      "Python",
+      "LightGBM",
+      "Machine Learning",
+      "Streamlit",
+      "Plotly",
+      "Google Gemini",
+    ],
+    position: "3rd Place",
+    sections: [
+      {
+        heading: "What it does",
+        items: [
+          "Undervalued Board: ranks players by the gap between model value and market value, with filters and shortlist export.",
+          "Find Similar: suggests affordable players who are statistically similar to a star, with a side-by-side radar.",
+          "Scouting Report: a player's profile, value history and an AI-written report grounded only in the numbers shown.",
+          "Backtest: season-by-season evidence that the signal works.",
+        ],
+      },
+      {
+        heading: "How it was built",
+        items: [
+          "Joined Understat performance data to Transfermarkt values with strict name matching, covering 98.8% of player-seasons with 900+ minutes.",
+          "LightGBM value model reaching R² 0.85 on log market value, with every prediction made out-of-fold and grouped by player.",
+          "Cosine similarity on standardised per-90 profiles for player comparisons.",
+          "Walk-forward backtest against a control group matched on season, age band and value quintile.",
+        ],
+      },
+      {
+        heading: "Results",
+        items: [
+          "+38% value growth against comparable players and a 68% hit rate across 125 picks.",
+          "A naive scout picking on expected goals and assists alone (npxG + xA per 90) managed +6% and 56%.",
+          "Each of the five seasons' shortlists beat its peers.",
+          "About 45% of the model's signal comes from team strength and league: the market pays for the badge.",
+        ],
+      },
+      {
+        heading: "Limitations",
+        items: [
+          "Understat has no defensive actions, so defenders are judged only on ball progression.",
+          "The 2019/20 results are flattered by the post-COVID market rebound; the other four seasons still beat their peers by 25% to 34%.",
+          "Market values are crowd estimates, not transfer fees.",
+        ],
+      },
+    ],
+    people: {
+      heading: "Team",
+      names: [
+        "Krithik Sharan S A",
+        "Uday Kiran Reddy Mule",
+      ],
+    },
+    images: [
+      { src: moneyballAward, alt: "Third Place Honors announcement from Devpost" },
+    ],
+  },
+  {
     title: 'SharkNinja JailbreakEDU AI Hackathon',
     description:
-      'Collaborated with a multidisciplinary team to develop an AI-driven solution for a real-world business challenge set by SharkNinja. Recognised among the top-performing teams through iterative problem-solving, mentorship, and final pitching. Associated with the University of Leeds.',
+      'Collaborated with a multidisciplinary team to develop an AI-driven solution for a real-world business challenge set by SharkNinja. Recognised among the top-performing teams through iterative problem-solving, mentorship, and final pitching. Selected as one of 28 students from across EMEA for the event at the company\'s Battersea office in London, 27-28 July 2026. Associated with the University of Leeds.',
     position: 'Top 5',
     images: [
+      { src: sharkninjaPresentation, alt: 'With my team at the SharkNinja JailbreakEDU AI Hackathon' },
       { src: sharkninjaTeam, alt: "Krithik's team with their certificates at the SharkNinja JailbreakEDU showcase" },
       { src: sharkninjaCohort, alt: 'The full SharkNinja JailbreakEDU AI Hackathon cohort' },
     ],
@@ -95,6 +162,32 @@ export const hackathonProjects: HackathonProject[] = [
     ],
   },
   {
+    title: "LeedsHack 2026: Athena",
+    description: "A student-led reimagining of Minerva, the University of Leeds' learning platform, paired with a refreshed mobile app. Athena brings timetables, learning, attendance and community into one dashboard, with gamified progress and early alerts for students at risk of disengaging. An academic prototype, not affiliated with the University.",
+    githubUrl: "https://github.com/krithiksharan13/The-Aegis",
+    liveUrl: "https://6988763ced27c437aed64f48--cute-kringle-0d5701.netlify.app",
+    tools: ["Python", "FastAPI", "SQLAlchemy", "SQLite", "Tailwind CSS"],
+    sections: [
+      {
+        heading: "What we built",
+        items: [
+          "A dashboard-first web platform for modules, assignments, timetables and student services.",
+          "Attendance check-in verified by QR code, location and campus Wi-Fi to prevent remote sign-ins.",
+          "Gamified learning with XP and streaks, plus an AI assistant that guides without giving answers away.",
+          "Weighted risk scoring that helps staff spot struggling students early.",
+        ],
+      },
+    ],
+    people: {
+      heading: "Team Athena",
+      names: ["Krithik Sharan Suresh Alagianayagi", "Uday Kiran Reddy Mule", "Haritej Karimisetti", "Asjad Moiz Khan"],
+    },
+    images: [
+      { src: leedshackTeam, alt: "The Athena team at LeedsHack 2026" },
+      { src: leedshackAthena, alt: "The Athena student dashboard" },
+    ],
+  },
+  {
     title: 'CheerpJ 2025',
     description:
       'This is a submission of CheerPJ Hackathon 2025. This project is a fully interactive GameBoy-style web console built using only HTML, CSS, and vanilla JavaScript. It is capable of running Java .jar games directly inside the browser using CheerpJ 3.0, without requiring any local Java installation. The UI simulates the classic handheld console, including a power button, LED indicator, startup animation, cartridge loading, and fully functional A/B, D-Pad, Start, and Select buttons. The project also includes a built-in game loader for .jar files.',
@@ -105,10 +198,10 @@ export const hackathonProjects: HackathonProject[] = [
   {
     title: 'AETHRA GLOBAL IDEATHON 2025: VoiceCity',
     description:
-      'VoiceCity is our submission for the Aethra Global Ideathon 2025, a project dedicated to reimagining urban accessibility through community-driven data and AI-powered technology. We came in the finalist panels amidst 250+ submissions.',
+      'VoiceCity is our submission for the Aethra Global Ideathon 2025, a project dedicated to reimagining urban accessibility through community-driven data and AI-powered technology. We were finalists among 250+ submissions and received an honorable mention.',
     githubUrl: 'https://github.com/krithiksharan13/AETHRA-GLOBAL-IDEATHON-2025',
     liveUrl: 'https://aethra-global-ideathon-2025.onrender.com/',
-    isWinner: true,
+    position: 'Finalist - Honorable Mention',
   },
   {
     title: "Spooky Maze - Escape the Alchemist's Study",
@@ -131,6 +224,6 @@ export const hackathonProjects: HackathonProject[] = [
     description:
       'This project was built and submitted as part of the DevOne Hack hackathon. This repository was created to push the project to GitHub for the hackathon submission. This repository contains the code and assets for my personal portfolio website, built to showcase my skills, experience, and projects.',
     githubUrl: 'https://github.com/krithiksharan13/Portfolio',
-    liveUrl: 'https://krithik-sharan.vercel.app/',
+    liveUrl: 'https://krithiksharan.vercel.app/',
   },
 ];

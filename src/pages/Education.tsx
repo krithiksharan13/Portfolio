@@ -25,7 +25,7 @@ const Education = () => {
         <motion.div
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true, amount: 0.1 }}
+          viewport={{ once: true, amount: 0.01 }}
           transition={{ staggerChildren: 0.2 }}
           className="max-w-4xl mx-auto"
         >

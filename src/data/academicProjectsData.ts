@@ -1,3 +1,4 @@
+import lasrPresenting from '@/assets/talks/lasr-presenting.webp';
 import crowdDetectionImg from '@/assets/academic/crowd-detection.webp';
 import leedsCrimeImg from '@/assets/academic/leeds-crime.webp';
 import dogRehomingImg from '@/assets/academic/dog-rehoming.webp';
@@ -6,7 +7,7 @@ import globalClimateImg from '@/assets/academic/global-climate.webp';
 export interface AcademicProject {
   title: string;
   emoji: string;
-  image: string;
+  image?: string;
   tag: 'Undergraduate' | 'Postgraduate';
   subtitle: string;
   developers?: string[];
@@ -23,6 +24,37 @@ export interface AcademicProject {
 }
 
 export const academicProjects: AcademicProject[] = [
+  {
+    title: "Forecasting the Beautiful Game: World Cup 2026 Prediction",
+    emoji: "⚽",
+    image: lasrPresenting,
+    tag: "Postgraduate",
+    subtitle: "Research Poster | Leeds Annual Statistical Research Workshop (LASR) 2026",
+    overview: "A research poster on forecasting international football tournaments with Bayesian inference and probabilistic graphical models. It moves beyond single predictions to calibrated probabilities that explicitly quantify uncertainty.",
+    objectives: [
+      "Forecast the tournament with probabilities rather than a single predicted winner",
+      "Quantify uncertainty in team strength and test whether the forecasts can be trusted",
+    ],
+    methods: [
+      "Extended Dixon-Coles goal model, fitted to over a decade of international match data",
+      "Bayesian updating of team strength, expressed as a probabilistic graphical model",
+      "50,000 simulations of the FIFA World Cup 2026",
+      "Calibration check on held-out matches",
+    ],
+    tools: [
+      "Python",
+      "SciPy",
+      "PyMC",
+      "Pandas",
+      "Matplotlib",
+    ],
+    results: [
+      "Estimated tournament-winning probabilities for the leading contenders, including a pre-tournament 12.32% for Argentina",
+      "Produced a transparent, interpretable framework that extends to other decisions under uncertainty",
+      "Presented at LASR 2026, University of Leeds, on 29-30 June 2026",
+    ],
+    githubUrl: "https://github.com/krithiksharan13/LASR-Academic-Poster",
+  },
   {
     title: "Leeds Crime Patterns: A Comparative Analysis of Student Areas",
     emoji: "🏙️",

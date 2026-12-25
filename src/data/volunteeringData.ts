@@ -1,12 +1,19 @@
+import volunteeringCelebration from '@/assets/experience/volunteering-celebration.webp';
 import { ExperienceItem } from './professionalExperience';
 
 export const volunteeringData: ExperienceItem[] = [
   {
-    role: "Academic Support Volunteer",
-    company: "IntoUniversity",
+    role: "Academic Mentor",
+    company: "IntoUniversity - East Centre, Leeds",
     duration: "December 2025 - Present",
-    description: "Tutoring Secondary school children in Science and Math, providing guidance on University selection.",
-    achievements: []
+    description: "Mentoring and tutoring secondary school students in science and maths, and guiding them on university choices.",
+    achievements: [
+      "Share advice and experience that helps young people think about their future aspirations.",
+      "Recognised at the University of Leeds Volunteering Celebration 2025/26 for this work.",
+    ],
+    images: [
+      { src: volunteeringCelebration, alt: "With my certificate at the University of Leeds Volunteering Celebration 2025/26" },
+    ],
   },
   {
     role: "Self-Organized Volunteer Educator for Government School Rural children",

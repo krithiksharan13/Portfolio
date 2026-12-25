@@ -38,3 +38,6 @@ supabase/.env
 
 # Lovable (legacy)
 .lovable
+
+# Original photos (contain personal details; optimised copies live in src/assets)
+new-photo
