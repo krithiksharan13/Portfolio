@@ -2,6 +2,7 @@
 import { Button } from '@/components/ui/button';
 import { Github, Linkedin, Mail, Phone } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { ContactForm } from '@/components/ContactForm';
 import Seo from '@/components/Seo';
 
 const Contact = () => {
@@ -40,13 +41,7 @@ const Contact = () => {
           </div>
 
           <div className="mt-12">
-            {/* ContactForm is parked until its Supabase backend is restored. */}
-            <Button asChild size="lg">
-              <a href="mailto:krithiksharan13@gmail.com">
-                <Mail className="mr-2 h-5 w-5" /> Email me
-              </a>
-            </Button>
-            <p className="mt-3 text-sm text-foreground/60 select-all">krithiksharan13@gmail.com</p>
+            <ContactForm />
           </div>
         </motion.div>
       </div>

@@ -183,7 +183,7 @@ export const hackathonProjects: HackathonProject[] = [
       names: ["Krithik Sharan Suresh Alagianayagi", "Uday Kiran Reddy Mule", "Haritej Karimisetti", "Asjad Moiz Khan"],
     },
     images: [
-      { src: leedshackTeam, alt: "The Athena team at LeedsHack 2026" },
+      { src: leedshackTeam, alt: "At LeedsHack 2026 with Team Athena" },
       { src: leedshackAthena, alt: "The Athena student dashboard" },
     ],
   },

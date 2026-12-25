@@ -45,7 +45,7 @@ export const otherExperiences: ExperienceItem[] = [
       "Managed 30+ registered teams and around 44 participants, with 12 finalist teams presenting on event day.",
       "Designed the full event flow, including the agenda, judging framework and evaluation criteria.",
       "Secured and coordinated 2 sponsors (EGN Ministries and Featherless AI), managing partnerships, prizes and participant credits.",
-      "Onboarded and coordinated 4 industry judges, streamlining evaluation with structured rubrics and scoring sheets.",
+      "Onboarded and coordinated 3 industry judges, streamlining evaluation with structured rubrics and scoring sheets.",
       "Built submission workflows that handled entries from 18+ teams across both tracks.",
       "Led participant communication across email and Discord, and hosted and moderated the live event for 3+ hours.",
       "Coordinated venue setup and a 4-person organising team, then ran post-event feedback, 300+ media files and certificates for 30+ recipients.",

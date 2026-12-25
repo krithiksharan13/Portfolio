@@ -17,9 +17,8 @@ now a self-hosted single-page app on Vercel with a Supabase backend.
 - **Portfolio search & filters** - full-text search plus quick tool filters
 - **Testimonials rail** - an infinite marquee of recommendations that expand on hover
 - **Light / dark mode** - system-aware, remembered per browser, no flash
-- **Live visitor counter** - distinct-visitor count via Supabase, shown in the footer (hidden until Supabase is restored)
-- **Working contact form** - submissions stored in Supabase (`contact_messages`);
-  replaced by an email link until Supabase is restored
+- **Live visitor counter** - distinct-visitor count via Supabase, shown in the footer
+- **Working contact form** - submissions stored in Supabase (`contact_messages`)
 - **SEO** - per-route title / description / canonical / OpenGraph tags,
   generated `sitemap.xml`, JSON-LD
 - **MCP server** - an optional read-only [Model Context Protocol](https://modelcontextprotocol.io)
@@ -87,6 +86,11 @@ SQL Editor (or `supabase db push`). It creates:
 - `visitors` + `track_visit()` / `get_visitor_count()` (SECURITY DEFINER RPCs)
 - `contact_messages` with an anonymous-insert-only RLS policy - read submissions
   in the Supabase Table Editor
+
+### Keeping Supabase awake
+
+Free Supabase projects pause after about a week of low activity. `api/keep-alive.ts`
+runs twice a day (`crons` in `vercel.json`) and makes a few read-only requests.
 
 ## Deployment
 
