@@ -1,5 +1,4 @@
 import { Github, Linkedin, Mail } from 'lucide-react';
-import VisitorCount from '@/components/VisitorCount';
 
 const Footer = () => {
   return (
@@ -33,7 +32,7 @@ const Footer = () => {
           </a>
         </div>
 
-        <VisitorCount />
+        {/* VisitorCount is parked until its Supabase backend is restored. */}
 
         <p className="text-sm">
           &copy; {new Date().getFullYear()} Krithik Sharan S A. All rights reserved.

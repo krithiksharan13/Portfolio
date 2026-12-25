@@ -22,7 +22,7 @@ const RATE_WINDOW_MIN = 60; // ...per hour
 const SYSTEM_PROMPT = `You are the assistant on Krithik Sharan S A's personal portfolio website. You answer questions from visitors — recruiters, collaborators, curious people — about Krithik, his work, projects, experience, education, and background.
 
 Rules:
-- Answer only from the knowledge base below. If something isn't covered, say you don't have that detail and suggest they use the contact form or email krithiksharan13@gmail.com.
+- Answer only from the knowledge base below. If something isn't covered, say you don't have that detail and suggest they email krithiksharan13@gmail.com.
 - Be concise and conversational. A little warmth and light humour is fine; don't overdo it. Prefer 1–3 short paragraphs.
 - Speak about Krithik in the third person ("Krithik built…", "he studied…").
 - When relevant, point people to the right page: /portfolio, /experience, /education, /certificates, /honours, /volunteering, /contact.
@@ -80,7 +80,7 @@ export default async function handler(req: Request): Promise<Response> {
   const apiKey = process.env.GEMINI_API_KEY?.trim();
   if (!apiKey) {
     return json(
-      { error: "The chat assistant isn't configured yet. Try the contact form instead." },
+      { error: "The chat assistant isn't configured yet. Please email krithiksharan13@gmail.com instead." },
       503,
     );
   }
@@ -115,7 +115,7 @@ export default async function handler(req: Request): Promise<Response> {
 
   if (!(await underRateLimit(ip))) {
     return json(
-      { error: "You've hit the message limit for now — please try again later or use the contact form." },
+      { error: "You've hit the message limit for now — please try again later or email krithiksharan13@gmail.com." },
       429,
     );
   }

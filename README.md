@@ -17,8 +17,9 @@ now a self-hosted single-page app on Vercel with a Supabase backend.
 - **Portfolio search & filters** - full-text search plus quick tool filters
 - **Testimonials rail** - an infinite marquee of recommendations that expand on hover
 - **Light / dark mode** - system-aware, remembered per browser, no flash
-- **Live visitor counter** - distinct-visitor count via Supabase, shown in the footer
-- **Working contact form** - submissions stored in Supabase (`contact_messages`)
+- **Live visitor counter** - distinct-visitor count via Supabase, shown in the footer (hidden until Supabase is restored)
+- **Working contact form** - submissions stored in Supabase (`contact_messages`);
+  replaced by an email link until Supabase is restored
 - **SEO** - per-route title / description / canonical / OpenGraph tags,
   generated `sitemap.xml`, JSON-LD
 - **MCP server** - an optional read-only [Model Context Protocol](https://modelcontextprotocol.io)
