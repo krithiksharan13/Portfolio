@@ -1,4 +1,5 @@
 import lasrPresenting from '@/assets/talks/lasr-presenting.webp';
+import vulnerabilityRiskImg from '@/assets/academic/vulnerability-risk.webp';
 import crowdDetectionImg from '@/assets/academic/crowd-detection.webp';
 import leedsCrimeImg from '@/assets/academic/leeds-crime.webp';
 import dogRehomingImg from '@/assets/academic/dog-rehoming.webp';
@@ -24,6 +25,41 @@ export interface AcademicProject {
 }
 
 export const academicProjects: AcademicProject[] = [
+  {
+    title: "Bayesian Networks for Software Vulnerability Risk",
+    emoji: "🛡️",
+    image: vulnerabilityRiskImg,
+    tag: "Postgraduate",
+    subtitle: "MSc Dissertation | School of Mathematics, University of Leeds, August 2026",
+    overview: "My MSc dissertation models software vulnerabilities as a joint probability distribution instead of predicting a single severity score. Combining topics learned from vulnerability descriptions with weakness categories and CVSS metrics, the Bayesian Network can work from partial evidence, reason backwards from severity to likely causes, and quantify its uncertainty.",
+    objectives: [
+      "Model severity as a full probability distribution rather than a point estimate",
+      "Support reasoning when a vulnerability has a description but no CVSS scores yet",
+      "Infer which weakness types are most likely given a known severity",
+    ],
+    methods: [
+      "Cleaned National Vulnerability Database records from 2010 to 2026 and filtered them to CVSS v3.x",
+      "Latent Dirichlet Allocation to extract 30 topics from free-text vulnerability descriptions",
+      "Bayesian Network linking topics, weakness categories (CWE) and CVSS metrics to severity",
+      "Compared a domain-knowledge network with one learned from the data by hill-climbing",
+      "Benchmarked against OLS regression, multinomial logistic regression and Random Forest",
+    ],
+    tools: [
+      "R",
+      "bnlearn",
+      "topicmodels",
+      "ggplot2",
+      "Python",
+      "Pandas",
+    ],
+    results: [
+      "Built the analysis on 234,470 vulnerability records",
+      "SQL injection was the most severe weakness group, with 49% of records rated Critical, while 90% of cross-site scripting records were rated Medium",
+      "The network answers partial-evidence, backward and what-if queries that the benchmark models were not built to handle",
+      "Found and fixed two weakness-mapping errors affecting more than 19,000 records before modelling",
+    ],
+    githubUrl: "https://github.com/krithiksharan13/MSc-Dissertation",
+  },
   {
     title: "Forecasting the Beautiful Game: World Cup 2026 Prediction",
     emoji: "⚽",

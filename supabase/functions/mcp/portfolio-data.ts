@@ -392,6 +392,14 @@ export const hackathonProjects = [
     result: "Top 10 Finalist",
   },
   {
+    title: "The Carbon Reality Project - Data & AI Hackathon 2026",
+    description: "An interactive dashboard asking whether countries are really cutting emissions or just moving them abroad. It combines 380+ energy and emissions files covering 231 countries, and compares the emissions each country produces with those it consumes. Built for the Earth, Environment & Climate track at the University of Leeds.",
+    githubUrl: "https://github.com/krithiksharan13/Data-and-AI-Hackathon-2026",
+    liveUrl: "https://illusionofclimateprogression.netlify.app/",
+    tools: ["Python", "Pandas", "NumPy", "Plotly.js", "Jupyter Notebook"],
+    result: "Submission",
+  },
+  {
     title: "LeedsHack 2026: Athena",
     description: "A student-led reimagining of Minerva, the University of Leeds' learning platform, paired with a refreshed mobile app. Athena brings timetables, learning, attendance and community into one dashboard, with gamified progress and early alerts for students at risk of disengaging. An academic prototype, not affiliated with the University.",
     githubUrl: "https://github.com/krithiksharan13/The-Aegis",
@@ -480,6 +488,34 @@ export const talks = [
 ];
 
 export const academicProjects = [
+  {
+    title: "Bayesian Networks for Software Vulnerability Risk",
+    tag: "Postgraduate",
+    subtitle: "MSc Dissertation | School of Mathematics, University of Leeds, August 2026",
+    overview: "My MSc dissertation models software vulnerabilities as a joint probability distribution instead of predicting a single severity score. Combining topics learned from vulnerability descriptions with weakness categories and CVSS metrics, the Bayesian Network can work from partial evidence, reason backwards from severity to likely causes, and quantify its uncertainty.",
+    methods: [
+      "Cleaned National Vulnerability Database records from 2010 to 2026 and filtered them to CVSS v3.x",
+      "Latent Dirichlet Allocation to extract 30 topics from free-text vulnerability descriptions",
+      "Bayesian Network linking topics, weakness categories (CWE) and CVSS metrics to severity",
+      "Compared a domain-knowledge network with one learned from the data by hill-climbing",
+      "Benchmarked against OLS regression, multinomial logistic regression and Random Forest",
+    ],
+    tools: [
+      "R",
+      "bnlearn",
+      "topicmodels",
+      "ggplot2",
+      "Python",
+      "Pandas",
+    ],
+    results: [
+      "Built the analysis on 234,470 vulnerability records",
+      "SQL injection was the most severe weakness group, with 49% of records rated Critical, while 90% of cross-site scripting records were rated Medium",
+      "The network answers partial-evidence, backward and what-if queries that the benchmark models were not built to handle",
+      "Found and fixed two weakness-mapping errors affecting more than 19,000 records before modelling",
+    ],
+    githubUrl: "https://github.com/krithiksharan13/MSc-Dissertation",
+  },
   {
     title: "Forecasting the Beautiful Game: World Cup 2026 Prediction",
     tag: "Postgraduate",
@@ -697,11 +733,44 @@ export const volunteering = [
   {
     role: "Academic Mentor",
     company: "IntoUniversity - East Centre, Leeds",
-    duration: "December 2025 - Present",
-    description: "Mentoring and tutoring secondary school students in science and maths, and guiding them on university choices.",
+    duration: "December 2025 - May 2026",
+    description: "Mentored and tutored secondary school students in science and maths, and guided them on university choices.",
     achievements: [
-      "Share advice and experience that helps young people think about their future aspirations.",
+      "Shared advice and experience to help young people think about their future aspirations.",
+      "Built meaningful connections with students through friendly, supportive mentoring.",
       "Recognised at the University of Leeds Volunteering Celebration 2025/26 for this work.",
+    ],
+  },
+  {
+    role: "LeadLUU Publicity Team Volunteer",
+    company: "Leeds University Union",
+    duration: "March 2026",
+    description: "Helped publicise LeadLUU 2026, the Leeds University Union student leader elections, and encouraged students to vote.",
+    achievements: [
+      "Proactively signposted students to the elections, explaining when, where and how to vote during the 16-18 March voting period.",
+      "Shared campaign flyers directing students to online voting by QR code and in-person voting at the LeadLUU Hub.",
+      "Encouraged students to take part in choosing the leaders who represent them.",
+    ],
+  },
+  {
+    role: "Student Volunteer - World Unite Festival 2026",
+    company: "Leeds University Union",
+    duration: "March 2026",
+    description: "Volunteered as a Faculty Officer on The Diversity Blog stall at LUU's spring festival celebrating cultures across campus.",
+    achievements: [
+      "Supported the development and coordination of blog content highlighting inclusive perspectives and student voices, in a segment organised by LUU's Education Officer.",
+      "Assisted with event logistics and on-the-ground delivery of the festival.",
+    ],
+  },
+  {
+    role: "Event Volunteer - Leeds Economics Conference 2026",
+    company: "Leeds Economics Society",
+    duration: "March 2026",
+    description: "Supported the running of a student conference on economics, finance and policy.",
+    achievements: [
+      "Helped with venue setup and coordination before panel discussions and keynote sessions.",
+      "Supported speakers and attendees during the event.",
+      "Captured photo and video content for event promotion and society media.",
     ],
   },
   {

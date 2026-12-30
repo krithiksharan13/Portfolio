@@ -1,18 +1,73 @@
 import volunteeringCelebration from '@/assets/experience/volunteering-celebration.webp';
+import leadluuFlyers from '@/assets/experience/leadluu-flyers.webp';
+import leadluuStall from '@/assets/experience/leadluu-stall.webp';
+import worldUniteBoard from '@/assets/experience/world-unite-board.webp';
+import worldUniteStall from '@/assets/experience/world-unite-stall.webp';
+import worldUniteBanner from '@/assets/experience/world-unite-banner.webp';
+import economicsBanner from '@/assets/experience/economics-banner.webp';
+import economicsVenue from '@/assets/experience/economics-venue.webp';
+import economicsSign from '@/assets/experience/economics-sign.webp';
 import { ExperienceItem } from './professionalExperience';
 
 export const volunteeringData: ExperienceItem[] = [
   {
     role: "Academic Mentor",
     company: "IntoUniversity - East Centre, Leeds",
-    duration: "December 2025 - Present",
-    description: "Mentoring and tutoring secondary school students in science and maths, and guiding them on university choices.",
+    duration: "December 2025 - May 2026",
+    description: "Mentored and tutored secondary school students in science and maths, and guided them on university choices.",
     achievements: [
-      "Share advice and experience that helps young people think about their future aspirations.",
+      "Shared advice and experience to help young people think about their future aspirations.",
+      "Built meaningful connections with students through friendly, supportive mentoring.",
       "Recognised at the University of Leeds Volunteering Celebration 2025/26 for this work.",
     ],
     images: [
       { src: volunteeringCelebration, alt: "With my certificate at the University of Leeds Volunteering Celebration 2025/26" },
+    ],
+  },
+  {
+    role: "LeadLUU Publicity Team Volunteer",
+    company: "Leeds University Union",
+    duration: "March 2026",
+    description: "Helped publicise LeadLUU 2026, the Leeds University Union student leader elections, and encouraged students to vote.",
+    achievements: [
+      "Proactively signposted students to the elections, explaining when, where and how to vote during the 16-18 March voting period.",
+      "Shared campaign flyers directing students to online voting by QR code and in-person voting at the LeadLUU Hub.",
+      "Encouraged students to take part in choosing the leaders who represent them.",
+    ],
+    images: [
+      { src: leadluuFlyers, alt: "LeadLUU 2026 election flyers" },
+      { src: leadluuStall, alt: "Election flyers and sweets for the LeadLUU campaign" },
+    ],
+  },
+  {
+    role: "Student Volunteer - World Unite Festival 2026",
+    company: "Leeds University Union",
+    duration: "March 2026",
+    description: "Volunteered as a Faculty Officer on The Diversity Blog stall at LUU's spring festival celebrating cultures across campus.",
+    achievements: [
+      "Supported the development and coordination of blog content highlighting inclusive perspectives and student voices, in a segment organised by LUU's Education Officer.",
+      "Assisted with event logistics and on-the-ground delivery of the festival.",
+    ],
+    images: [
+      { src: worldUniteBoard, alt: "The Celebrate Leeds Diversity string activity" },
+      { src: worldUniteStall, alt: "The Diversity Blog stall on campus" },
+      { src: worldUniteBanner, alt: "World Unite Festival bunting" },
+    ],
+  },
+  {
+    role: "Event Volunteer - Leeds Economics Conference 2026",
+    company: "Leeds Economics Society",
+    duration: "March 2026",
+    description: "Supported the running of a student conference on economics, finance and policy.",
+    achievements: [
+      "Helped with venue setup and coordination before panel discussions and keynote sessions.",
+      "Supported speakers and attendees during the event.",
+      "Captured photo and video content for event promotion and society media.",
+    ],
+    images: [
+      { src: economicsBanner, alt: "Leeds Economics Society banner at the conference" },
+      { src: economicsVenue, alt: "Lecture theatre set up for attendees" },
+      { src: economicsSign, alt: "The conference welcome sign I wrote" },
     ],
   },
   {

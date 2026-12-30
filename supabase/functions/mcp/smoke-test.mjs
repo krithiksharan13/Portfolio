@@ -38,7 +38,7 @@ check("list_projects search excludes non-matches", projData.academic.length === 
 // list_projects category filter
 const acad = handleRpc({ jsonrpc: "2.0", id: 5, method: "tools/call", params: { name: "list_projects", arguments: { category: "academic" } } });
 const acadData = acad.result.structuredContent.result;
-check("category=academic returns academic only", acadData.academic.length === 5 && acadData.portfolio.length === 0);
+check("category=academic returns academic only", acadData.academic.length === 6 && acadData.portfolio.length === 0);
 
 // list_experience filter
 const exp = handleRpc({ jsonrpc: "2.0", id: 6, method: "tools/call", params: { name: "list_experience", arguments: { category: "professional" } } });

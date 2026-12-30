@@ -162,6 +162,43 @@ export const hackathonProjects: HackathonProject[] = [
     ],
   },
   {
+    title: "The Carbon Reality Project - Data & AI Hackathon 2026",
+    description: "An interactive dashboard asking whether countries are really cutting emissions or just moving them abroad. It combines 380+ energy and emissions files covering 231 countries, and compares the emissions each country produces with those it consumes. Built for the Earth, Environment & Climate track at the University of Leeds.",
+    githubUrl: "https://github.com/krithiksharan13/Data-and-AI-Hackathon-2026",
+    liveUrl: "https://illusionofclimateprogression.netlify.app/",
+    tools: ["Python", "Pandas", "NumPy", "Plotly.js", "Jupyter Notebook"],
+    sections: [
+      {
+        heading: "What we built",
+        items: [
+          "Carbon outsourcing map showing the gap between production-based and consumption-based emissions.",
+          "Carbon Accountability Score (0-100) combining consumption, outsourcing and GDP per capita, adjusted for real reductions.",
+          "Hidden Emissions Index flagging countries whose domestic emissions fell while consumption emissions stayed flat or rose.",
+          "Energy explorer with a yearly slider (1990-2023) comparing fossil fuels, renewables and CO₂.",
+        ],
+      },
+      {
+        heading: "How it was built",
+        items: [
+          "Reshaped and merged 380+ EIA files into one country-year dataset with standardised energy units.",
+          "Added consumption-based emissions from Our World in Data and carbon budgets from the Global Carbon Project.",
+          "Engineered features for decoupling, CO₂ intensity, per-capita emissions and renewable share.",
+        ],
+      },
+      {
+        heading: "What we found",
+        items: [
+          "Falling domestic emissions can hide pollution that has moved abroad through trade.",
+          "Renewable growth alone doesn't guarantee lower emissions: many countries add clean capacity without retiring fossil fuels.",
+        ],
+      },
+    ],
+    people: {
+      heading: "Team",
+      names: ["Krithik Sharan Suresh Alagianayagi", "Uday Kiran Reddy Mule", "Haritej Karimisetti", "Asjad Moiz Khan"],
+    },
+  },
+  {
     title: "LeedsHack 2026: Athena",
     description: "A student-led reimagining of Minerva, the University of Leeds' learning platform, paired with a refreshed mobile app. Athena brings timetables, learning, attendance and community into one dashboard, with gamified progress and early alerts for students at risk of disengaging. An academic prototype, not affiliated with the University.",
     githubUrl: "https://github.com/krithiksharan13/The-Aegis",
